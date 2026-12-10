@@ -30,7 +30,7 @@ These are starting controls, not measurements from photographs. The recipe is no
 ## Required build and review
 
 1. Run the recipe through the existing MPFB headless Blender exporter. Do not change MPFB defaults or the shared Character 001 recipe/assets.
-2. Export a GLB and machine-readable audit report into the gitignored `output/character_002/` directory.
+2. Run `python tools/run_identity_ab.py --a character/recipes/demo_a.json --b character/recipes/character_002.json --out output/identity_ab/character_002`. The C002 GLB and audit report will be in that gitignored directory alongside the comparison report.
 3. Verify the generated character has a skin, UVs, the expected 163-joint rig and 67 facial targets, with non-empty native neutral geometry and topology fingerprints.
 4. Compare against `character/recipes/demo_a.json` only as a technical control. `demo_a` is not Character 001 and must never be labelled as such.
 5. Render matching front, three-quarter and profile stills, plus neutral, blink and jaw-open expression previews. Inspect the actual images; do not infer appearance from a successful GLB export.
