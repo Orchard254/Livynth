@@ -1,0 +1,18 @@
+{
+  "schema": "livynth.identity.recipe.v1",
+  "character_id": "character_002",
+  "source": "manual_parameters",
+  "macros": {
+    "gender": 1.0,
+    "age": 0.5,
+    "muscle": 0.5,
+    "weight": 0.5,
+    "proportions": 0.5,
+    "height": 0.5,
+    "race": {
+      "african": 1.0,
+      "asian": 0.0,
+      "caucasian": 0.0
+    }
+  }
+}
